@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXQ - Think Faster. Break Everything.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nexqGreen: "#00E676",
+              nexqYellow: "#FFEB3B",
+              nexqRed: "#FF3D3D",
+              nexqGreenDark: "#0d2814",
+              nexqBlack: "#08070D",
+            },
+            fontFamily: {
+              display: ["Arial Black", "Impact", "system-ui", "sans-serif"],
+            },
+            keyframes: {
+              marquee: {
+                "0%": { transform: "translateX(0)" },
+                "100%": { transform: "translateX(-50%)" },
+              },
+              pulseGlow: {
+                "0%,100%": { boxShadow: "0 0 0 rgba(0,230,118,0)" },
+                "50%": { boxShadow: "0 0 30px rgba(0,230,118,0.45)" },
+              },
+            },
+            animation: {
+              marquee: "marquee 14s linear infinite",
+              pulseGlow: "pulseGlow 2.2s ease-in-out infinite",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        text-rendering: geometricPrecision;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+  </head>
+  <body class="bg-nexqBlack font-display text-white">
+    <div class="relative w-full overflow-hidden">
+      <div class="pointer-events-none absolute -top-20 left-10 h-48 w-60 rotate-[-9deg] border-8 border-nexqGreen/90"></div>
+      <div class="pointer-events-none absolute right-10 top-24 h-36 w-52 rotate-[11deg] border-8 border-nexqYellow"></div>
+      <div class="pointer-events-none absolute bottom-32 left-[46%] h-24 w-24 rotate-[18deg] bg-nexqRed"></div>
+
+      <header class="flex w-full items-center justify-between px-4 py-8 sm:px-8 lg:px-14">
+        <a href="index.html" class="inline-flex border-4 border-nexqGreen bg-black px-4 py-2 shadow-[6px_6px_0_0_#00E676]">
+          <img src="assets/logo-nexq.png" alt="Logo NEXQ" class="h-8 w-auto sm:h-10" />
+        </a>
+        <a
+          href="protocole.html"
+          class="inline-block rotate-[1deg] border-4 border-nexqGreen bg-nexqGreen px-5 py-2 text-sm font-black uppercase tracking-wide text-black transition duration-150 hover:-translate-y-1 hover:translate-x-1 hover:bg-nexqYellow"
+        >
+          Activer le protocole
+        </a>
+      </header>
+
+      <main class="w-full space-y-16 pb-16">
+        <section class="grid items-center gap-10 px-4 sm:px-8 lg:grid-cols-2 lg:px-14">
+          <div class="space-y-6">
+            <p class="inline-block border-4 border-nexqYellow bg-nexqYellow px-3 py-1 text-sm font-black uppercase text-black sm:text-base">
+              Boisson cognitive futuriste
+            </p>
+            <h1 class="text-5xl font-black uppercase leading-[0.9] sm:text-6xl lg:text-8xl">
+              Think Faster.<br />
+              <span class="text-nexqGreen">Break Everything.</span>
+            </h1>
+            <p class="max-w-xl border-4 border-white bg-black px-5 py-4 text-lg font-bold leading-relaxed">
+              Ton cerveau a une version 2.0. Tu n'as juste pas encore trouve comment l'activer.
+            </p>
+            <div id="cta" class="flex flex-wrap gap-4">
+              <a
+                href="protocole.html"
+                class="inline-block border-4 border-nexqGreen bg-nexqGreen px-8 py-4 text-lg font-black uppercase text-black transition duration-150 hover:-translate-y-1 hover:translate-x-1"
+              >
+                Activer le protocole
+              </a>
+              <a
+                href="manifeste.html"
+                class="inline-block border-4 border-white bg-transparent px-8 py-4 text-lg font-black uppercase text-white transition duration-150 hover:-translate-y-1 hover:-translate-x-1 hover:bg-white hover:text-black"
+              >
+                Lire le manifeste
+              </a>
+            </div>
+          </div>
+
+          <div class="relative flex w-full justify-center">
+            <div class="relative mx-auto w-full max-w-[min(700px,calc(100vw-2rem))]">
+              <div
+                class="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[92%] w-[88%] -translate-x-1/2 -translate-y-1/2 rotate-[6deg] border-8 border-nexqGreen"
+                aria-hidden="true"
+              ></div>
+              <div
+                class="relative z-10 mx-auto h-[min(560px,72dvh)] min-h-[200px] w-full overflow-hidden border-8 border-white bg-[#0b0b12] shadow-[0_0_0_6px_#08070D,20px_20px_0_0_#00E676] animate-pulseGlow"
+              >
+                <video
+                  class="absolute inset-0 z-10 h-full w-full object-cover object-center"
+                  src="assets/nexq-hero.mp4"
+                  title="NEXQ — visuel canette"
+                  playsinline
+                  autoplay
+                  muted
+                  loop
+                >
+                  <a href="assets/nexq-hero.mp4" class="text-nexqGreen underline">Telecharger la video</a>
+                </video>
+              </div>
+              <a
+                href="protocole.html"
+                class="absolute -bottom-5 left-1/2 z-20 inline-block -translate-x-1/2 border-4 border-nexqRed bg-nexqRed px-5 py-3 text-sm font-black uppercase text-black transition duration-150 hover:-translate-y-1 hover:translate-x-1 sm:left-5 sm:translate-x-0"
+              >
+                Debloquer une direction creative
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="w-full border-y-8 border-nexqYellow bg-nexqYellow py-4 text-black">
+          <div class="overflow-hidden whitespace-nowrap">
+            <div class="animate-marquee inline-block min-w-full text-2xl font-black uppercase tracking-widest sm:text-3xl">
+              ENERGY - POWER - FOCUS - SPEED - RESET - ENERGY - POWER - FOCUS - SPEED - RESET - ENERGY - POWER - FOCUS - SPEED - RESET -
+              ENERGY - POWER - FOCUS - SPEED - RESET -
+            </div>
+          </div>
+        </section>
+
+        <section class="grid w-full gap-8 px-4 sm:px-8 lg:grid-cols-2 lg:px-14">
+          <article class="border-8 border-nexqGreen bg-nexqGreenDark p-7">
+            <h2 class="text-3xl font-black uppercase sm:text-4xl">NEXQ Formula-X</h2>
+            <p class="mt-5 text-lg font-semibold leading-relaxed text-white/95">
+              Dopamine Sync Complex · Nootropiques de 4eme generation · Electrolytes quantiques · Adaptogenes neuro-amplifies.
+              Une formule concue non pas pour te reveiller, mais pour te reinitialiser.
+            </p>
+          </article>
+          <article class="rotate-[-1deg] border-8 border-nexqRed bg-black p-7">
+            <h2 class="text-3xl font-black uppercase text-nexqGreen sm:text-4xl">Le manifeste NEXQ</h2>
+            <p class="mt-5 text-lg font-semibold leading-relaxed text-white">
+              Le manifeste complet est maintenant sur une page dediee pour une lecture immersive.
+            </p>
+            <a
+              href="manifeste.html"
+              class="mt-5 inline-block border-4 border-white px-6 py-3 text-sm font-black uppercase transition hover:bg-white hover:text-black"
+            >
+              Ouvrir la page manifeste
+            </a>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

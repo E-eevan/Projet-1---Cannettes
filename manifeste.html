@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXQ - Manifeste</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nexqGreen: "#00E676",
+              nexqYellow: "#FFEB3B",
+              nexqRed: "#FF3D3D",
+              nexqGreenDark: "#0d2814",
+              nexqBlack: "#08070D",
+            },
+            fontFamily: {
+              display: ["Arial Black", "Impact", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        text-rendering: geometricPrecision;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+  </head>
+  <body class="bg-nexqBlack font-display text-white">
+    <div class="mx-auto w-full px-4 py-8 sm:px-8 lg:px-14">
+      <header class="mb-12 flex flex-wrap items-center justify-between gap-4">
+        <a href="index.html" class="inline-flex border-4 border-nexqGreen bg-black px-4 py-2 shadow-[6px_6px_0_0_#00E676]">
+          <img src="assets/logo-nexq.png" alt="Logo NEXQ" class="h-8 w-auto sm:h-10" />
+        </a>
+        <a href="index.html" class="border-4 border-white px-4 py-2 text-sm font-black uppercase transition hover:bg-white hover:text-black">
+          Retour accueil
+        </a>
+      </header>
+
+      <section class="border-8 border-nexqGreen bg-black p-7 sm:p-10">
+        <p class="mb-5 inline-block border-4 border-nexqYellow bg-nexqYellow px-3 py-1 text-sm font-black uppercase text-black">
+          Manifeste officiel
+        </p>
+        <h1 class="text-4xl font-black uppercase leading-[0.92] text-white sm:text-6xl lg:text-7xl">
+          La fatigue n'est pas un etat.
+          <span class="text-nexqRed">C'est une prison.</span>
+        </h1>
+        <p class="mt-8 max-w-5xl text-lg font-semibold leading-relaxed text-white sm:text-2xl">
+          Et tu en as la cle depuis toujours. NEXQ n'est pas une boisson, c'est un signal d'alarme pour neurones en veille.
+          On ne te propose pas de l'energie. On te rend ce qui t'appartient : ta lucidite, ta vitesse, ton feu.
+          Le monde ne ralentit pas pour toi.
+          <span class="text-nexqGreen">Alors ne ralentis pas.</span>
+        </p>
+      </section>
+    </div>
+  </body>
+</html>
